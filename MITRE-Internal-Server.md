@@ -1,6 +1,6 @@
 # Overview
 
-An instance of the Data Trust Service is running on `http://pathways.mitre.org:3005`.
+An instance of the Data Trust Service is running on `http://pathways.mitre.org:3005` (or `https://pathways.mitre.org:8880`).
 
 
 ## Steps to Update
